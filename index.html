@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de videojuegos con productos destacados y diseño responsivo.">
+    <title>Pixel Zone | Tienda de Videojuegos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado" id="inicio">
+        <div class="contenedor encabezado-contenido">
+            <a class="marca" href="#inicio" aria-label="Ir al inicio de Pixel Zone">
+                <img src="img/logo-pixel-zone.svg" alt="Logotipo de Pixel Zone" width="64" height="64">
+                <div>
+                    <h1>Pixel Zone</h1>
+                    <p>Videojuegos para todos los estilos de jugador.</p>
+                </div>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+                <ul class="menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#categorias">Categorías</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenido-principal contenedor">
+        <section class="presentacion" aria-labelledby="titulo-presentacion">
+            <div class="presentacion-texto">
+                <p class="etiqueta">Tienda online</p>
+                <h2 id="titulo-presentacion">Encuentra tu próxima aventura</h2>
+                <p>
+                    Explora una selección de videojuegos de acción, aventura, estrategia y carreras.
+                    Revisa nuestros productos destacados y elige el título que más se adapte a tu estilo.
+                </p>
+                <a class="boton" href="#productos">Ver productos</a>
+            </div>
+            <img class="presentacion-imagen" src="img/banner-gaming.svg" alt="Ilustración de un control de videojuegos y elementos digitales" width="620" height="360">
+        </section>
+
+        <section class="seccion" id="productos" aria-labelledby="titulo-productos">
+            <div class="seccion-encabezado">
+                <div>
+                    <p class="etiqueta">Selección destacada</p>
+                    <h2 id="titulo-productos">Productos destacados</h2>
+                </div>
+                <p>Seis títulos para distintos tipos de jugador.</p>
+            </div>
+
+            <ul class="productos-grid">
+                <li class="producto-card">
+                    <article>
+                        <img src="img/nebula-raiders.svg" alt="Portada ilustrada del videojuego Nebula Raiders" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Acción</span>
+                            <h3>Nebula Raiders</h3>
+                            <p>Explora sistemas remotos y enfrenta flotas rivales en combates espaciales.</p>
+                            <p class="precio">$24.990</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="producto-card">
+                    <article>
+                        <img src="img/chrono-drift.svg" alt="Portada ilustrada del videojuego Chrono Drift" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Carreras</span>
+                            <h3>Chrono Drift</h3>
+                            <p>Compite en circuitos urbanos y domina derrapes en escenarios futuristas.</p>
+                            <p class="precio">$19.990</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="producto-card">
+                    <article>
+                        <img src="img/kingdom-tactics.svg" alt="Portada ilustrada del videojuego Kingdom Tactics" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Estrategia</span>
+                            <h3>Kingdom Tactics</h3>
+                            <p>Administra recursos, fortalece tu reino y planifica cada batalla.</p>
+                            <p class="precio">$21.990</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="producto-card">
+                    <article>
+                        <img src="img/echoes-forest.svg" alt="Portada ilustrada del videojuego Echoes of the Forest" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Aventura</span>
+                            <h3>Echoes of the Forest</h3>
+                            <p>Descubre ruinas antiguas y resuelve misterios ocultos en un bosque mágico.</p>
+                            <p class="precio">$22.990</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="producto-card">
+                    <article>
+                        <img src="img/iron-arena.svg" alt="Portada ilustrada del videojuego Iron Arena" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Combate</span>
+                            <h3>Iron Arena</h3>
+                            <p>Entra a la arena, combina habilidades y supera desafíos de dificultad creciente.</p>
+                            <p class="precio">$17.990</p>
+                        </div>
+                    </article>
+                </li>
+                <li class="producto-card">
+                    <article>
+                        <img src="img/starlight-valley.svg" alt="Portada ilustrada del videojuego Starlight Valley" width="600" height="360">
+                        <div class="producto-contenido">
+                            <span class="categoria">Simulación</span>
+                            <h3>Starlight Valley</h3>
+                            <p>Construye tu refugio, cultiva recursos y conoce a los habitantes del valle.</p>
+                            <p class="precio">$16.990</p>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section class="seccion categorias" id="categorias" aria-labelledby="titulo-categorias">
+            <div>
+                <p class="etiqueta">Explora por género</p>
+                <h2 id="titulo-categorias">Categorías disponibles</h2>
+            </div>
+            <ul class="lista-categorias">
+                <li>Acción y combate</li>
+                <li>Aventura</li>
+                <li>Estrategia</li>
+                <li>Carreras</li>
+                <li>Simulación</li>
+                <li>Independientes</li>
+            </ul>
+        </section>
+
+        <section class="seccion contacto" id="contacto" aria-labelledby="titulo-contacto">
+            <div>
+                <p class="etiqueta">Contacto</p>
+                <h2 id="titulo-contacto">¿Necesitas ayuda para elegir?</h2>
+                <p>Escríbenos y te orientaremos según el tipo de juego que estés buscando.</p>
+            </div>
+            <address class="datos-contacto">
+                <a href="mailto:contacto@pixelzone.cl">contacto@pixelzone.cl</a>
+                <span>Atención online: lunes a viernes, 09:00 a 18:00</span>
+            </address>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor pie-contenido">
+            <p>© 2026 Pixel Zone. Tienda de videojuegos.</p>
+            <nav aria-label="Navegación secundaria">
+                <ul class="menu menu-footer">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
